@@ -43,6 +43,17 @@
       "city": "Dadar West, Prabhadevi, Mumbai, Maharashtra",
       "rating": "5.0",
       "reviews": 46
+    },
+    {
+      "id": "5",
+      "name": "Truelixir Life Science",
+      "nameHi": "ट्रूएलिक्सिर लाइफ साइंस",
+      "tagline": "Natural Immunity Booster — 100% Ayurvedic, Vegetarian, Vegan — 4.9★ (214) — Shendra MIDC",
+      "folder": "5",
+      "phone": "098222 31107",
+      "city": "Shendra MIDC, Chhatrapati Sambhajinagar, Maharashtra",
+      "rating": "4.9",
+      "reviews": 214
     }
   ]
 }
