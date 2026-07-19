@@ -10,6 +10,7 @@ with no build step.
 | Portfolio hub | https://mrswagatrathod.github.io/CSNWEBS/ |
 | Client 1 — Kumar Karwa & Associates | https://mrswagatrathod.github.io/CSNWEBS/1/ |
 | Client 2 — Kailas Sonune & Associates | https://mrswagatrathod.github.io/CSNWEBS/2/ |
+| Client 3 — S.M. Puj & Co. | https://mrswagatrathod.github.io/CSNWEBS/3/ |
 
 ## 📁 Folder structure
 ```
