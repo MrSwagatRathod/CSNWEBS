@@ -12,6 +12,7 @@ with no build step.
 | Client 2 — SPS Tax Consultants (एसपीएस टैक्स कंसल्टेंट्स) 5.0★ 46 reviews | https://mrswagatrathod.github.io/CSNWEBS/2/ |
 | Client 3 — S.M. Puj & Co. | https://mrswagatrathod.github.io/CSNWEBS/3/ |
 | Client 4 — SPS Tax Consultants – Premium Luxury (NEW) | https://mrswagatrathod.github.io/CSNWEBS/4/ |
+| Client 5 — Truelixir Life Science – Natural Immunity Booster – 4.9★ (214) – Shendra MIDC (NEW) | https://mrswagatrathod.github.io/CSNWEBS/5/ |
 
 ## 📁 Folder structure
 ```
@@ -27,6 +28,8 @@ CSNWEBS/
 ├─ 3/                  # Client 3 — S.M. Puj & Co.
 ├─ 4/                  # Client 4 — SPS Tax Consultants – Dadar West (5.0★) ← premium site accessible at /4/
 │   └─ index.html      # Same luxury site with canonical /4/
+├─ 5/                  # Client 5 — Truelixir Life Science – Natural Immunity Booster (NEW) – Shendra MIDC, Aurangabad
+│   └─ index.html      # Premium Ayurvedic wellness single-file + SEO + 4.9★
 ├─ template/           # Starter kit — copy to create a new client
 │   ├─ index.html
 │   └─ assets/css/style.css
