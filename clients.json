@@ -13,14 +13,14 @@
     },
     {
       "id": "2",
-      "name": "Kailas Sonune & Associates",
-      "nameHi": "",
-      "tagline": "Chartered Accountant & Tax Consultants",
+      "name": "SPS Tax Consultants",
+      "nameHi": "एसपीएस टैक्स कंसल्टेंट्स",
+      "tagline": "Chartered Accountant — GST, ITR, Audit & Business Advisory — 5.0★ (46)",
       "folder": "2",
-      "phone": "099708 76728",
-      "city": "Chhatrapati Sambhajinagar, Maharashtra",
-      "rating": "",
-      "reviews": 0
+      "phone": "089282 85271",
+      "city": "Dadar West, Prabhadevi, Mumbai, Maharashtra",
+      "rating": "5.0",
+      "reviews": 46
     },
     {
       "id": "3",
@@ -32,6 +32,17 @@
       "city": "Dadar West, Mumbai, Maharashtra",
       "rating": "4.9",
       "reviews": 52
+    },
+    {
+      "id": "4",
+      "name": "SPS Tax Consultants",
+      "nameHi": "एसपीएस टैक्स कंसल्टेंट्स",
+      "tagline": "Chartered Accountant — GST, ITR, Audit — 5.0★ (46 reviews) — Dadar West",
+      "folder": "4",
+      "phone": "089282 85271",
+      "city": "Dadar West, Prabhadevi, Mumbai, Maharashtra",
+      "rating": "5.0",
+      "reviews": 46
     }
   ]
 }
