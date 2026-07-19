@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kumar Karwa &amp; Associates | Chartered Accountants — Chhatrapati Sambhajinagar</title>
+<meta name="description" content="Kumar Karwa & Associates — trusted Chartered Accountants in CIDCO, Chhatrapati Sambhajinagar. Expert ITR filing, income tax, GST, audit & business advisory. Rated 5.0 ★ on Google from 117 reviews." />
+<meta name="theme-color" content="#0b1f3a" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0b1f3a;
+    --navy-2:#102a43;
+    --navy-3:#16395f;
+    --gold:#d4af37;
+    --gold-soft:#e8c869;
+    --ink:#102a43;
+    --muted:#5b6b7e;
+    --bg:#f6f8fb;
+    --white:#ffffff;
+    --shadow:0 18px 40px -18px rgba(11,31,58,.45);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  .dev{font-family:'Noto Sans Devanagari','Poppins',sans-serif}
+  a{text-decoration:none;color:inherit}
+  img{max-width:100%;display:block}
+  .container{max-width:1140px;margin:0 auto;padding:0 22px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.95rem;
+    padding:13px 24px;border-radius:999px;transition:.25s ease;cursor:pointer;border:none;
+  }
+  .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-soft));color:#1a1303;box-shadow:0 10px 24px -10px rgba(212,175,55,.8)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 30px -10px rgba(212,175,55,.9)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(11,31,58,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+    background:linear-gradient(135deg,var(--gold),var(--gold-soft));color:#1a1303;font-size:1.05rem;letter-spacing:.5px;
+  }
+  .brand .name{font-weight:700;line-height:1.1;font-size:1.02rem}
+  .brand .name small{display:block;font-weight:500;font-size:.7rem;color:var(--gold-soft);letter-spacing:1px}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{color:#cdd9e8;font-size:.92rem;font-weight:500;transition:.2s}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{display:flex;align-items:center;gap:12px}
+  .menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer}
+  .mobile-menu{display:none;background:var(--navy-2);padding:14px 22px;flex-direction:column;gap:6px}
+  .mobile-menu a{color:#cdd9e8;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07);font-weight:500}
+
+  /* Hero */
+  .hero{position:relative;color:#fff;overflow:hidden;background:
+      radial-gradient(1200px 600px at 80% -10%,rgba(212,175,55,.22),transparent 60%),
+      radial-gradient(900px 500px at -10% 110%,rgba(22,57,95,.6),transparent 55%),
+      linear-gradient(160deg,var(--navy),var(--navy-2));}
+  .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 70% 30%,#000,transparent 75%);opacity:.6}
+  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:78px 0 86px}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:500;color:#eaf1fb}
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:#37d67a;box-shadow:0 0 0 4px rgba(55,214,122,.25)}
+  .hero h1{font-size:clamp(2.1rem,4.5vw,3.4rem);line-height:1.1;font-weight:800;margin:18px 0 6px;letter-spacing:-.5px}
+  .hero h1 .gold{color:var(--gold-soft)}
+  .hero .hindi{font-size:1.25rem;color:var(--gold-soft);font-weight:700;margin-bottom:14px}
+  .hero p.lead{color:#cdd9e8;font-size:1.05rem;max-width:520px;margin-bottom:22px}
+  .rating-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+  .stars{color:var(--gold);font-size:1.3rem;letter-spacing:2px}
+  .rating-num{font-weight:800;font-size:1.4rem}
+  .rating-sub{color:#9fb3c8;font-size:.9rem}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:26px;backdrop-filter:blur(8px);box-shadow:var(--shadow)
+  }
+  .hero-card h3{font-size:1.05rem;margin-bottom:14px;color:#fff}
+  .quick{display:flex;flex-direction:column;gap:12px}
+  .quick a{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:12px 14px;border-radius:14px;transition:.2s;color:#eaf1fb}
+  .quick a:hover{background:rgba(255,255,255,.16);transform:translateX(3px)}
+  .quick .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--gold-soft));color:#1a1303;font-size:1.1rem;flex:none}
+  .quick small{display:block;color:#9fb3c8;font-size:.74rem}
+  .quick b{font-size:.95rem}
+
+  /* Stats */
+  .stats{background:var(--navy);color:#fff}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:34px 0}
+  .stat{text-align:center;padding:8px}
+  .stat .n{font-size:2.1rem;font-weight:800;color:var(--gold-soft);line-height:1}
+  .stat .l{color:#a9bcd1;font-size:.86rem;margin-top:6px}
+
+  /* Sections */
+  section.block{padding:74px 0}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 46px}
+  .kicker{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+  .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;margin:10px 0 12px;color:var(--navy)}
+  .sec-head p{color:var(--muted);font-size:1.02rem}
+
+  /* Services */
+  .services{background:var(--white)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{
+    background:var(--bg);border:1px solid #e7edf5;border-radius:var(--radius);padding:28px;transition:.25s;position:relative;overflow:hidden
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .card .ic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(135deg,var(--navy),var(--navy-3));color:var(--gold-soft);margin-bottom:16px}
+  .card h3{font-size:1.18rem;margin-bottom:8px;color:var(--navy)}
+  .card p{color:var(--muted);font-size:.94rem}
+
+  /* Why us */
+  .why{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff}
+  .why .sec-head h2{color:#fff}
+  .why .sec-head p{color:#b9cae0}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .why-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px;text-align:center}
+  .why-item .ic{font-size:1.8rem;margin-bottom:10px}
+  .why-item h4{font-size:1.05rem;margin-bottom:6px}
+  .why-item p{color:#aab9cf;font-size:.88rem}
+
+  /* Reviews */
+  .reviews{background:var(--white)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .rev{background:var(--bg);border:1px solid #e7edf5;border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:12px}
+  .rev .stars{font-size:1.05rem}
+  .rev p{color:var(--ink);font-size:.95rem;flex:1}
+  .rev .who{display:flex;align-items:center;gap:12px}
+  .rev .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy-3));color:var(--gold-soft);display:grid;place-items:center;font-weight:700}
+  .rev .who b{font-size:.92rem}
+  .rev .who small{color:var(--muted);display:block;font-size:.78rem}
+
+  /* Contact */
+  .contact{background:var(--bg)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch}
+  .contact-info{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:22px;padding:34px;box-shadow:var(--shadow)}
+  .contact-info h3{font-size:1.4rem;margin-bottom:20px}
+  .ci{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
+  .ci .ic{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:rgba(255,255,255,.1);color:var(--gold-soft);font-size:1.2rem;flex:none}
+  .ci b{display:block;font-size:.95rem}
+  .ci span{color:#aab9cf;font-size:.9rem}
+  .ci a{color:#eaf1fb}
+  .map{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);min-height:340px;border:1px solid #e7edf5}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;filter:saturate(1.05)}
+  .map-link{display:block;text-align:center;margin-top:14px}
+
+  /* Footer */
+  footer{background:var(--navy);color:#aab9cf;padding:40px 0 26px;border-top:1px solid rgba(255,255,255,.08)}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .foot .brand .name{color:#fff}
+  .foot small{font-size:.84rem}
+  .foot .social{display:flex;gap:12px}
+  .foot .social a{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#fff;transition:.2s}
+  .foot .social a:hover{background:var(--gold);color:#1a1303}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:920px){
+    .hero-grid{grid-template-columns:1fr;padding:54px 0 60px}
+    .cards,.rev-grid{grid-template-columns:1fr 1fr}
+    .why-grid{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:1fr 1fr;gap:24px}
+    .contact-grid{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .menu-btn{display:block}
+    .nav-cta .btn-ghost{display:none}
+  }
+  @media(max-width:560px){
+    .cards,.rev-grid,.why-grid{grid-template-columns:1fr}
+    .hero h1{font-size:2rem}
+    .foot{flex-direction:column;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#top">
+      <div class="logo">KK</div>
+      <div class="name">Kumar Karwa &amp; Associates<small class="dev">कुमार करवा &amp; एसोसिएट्स</small></div>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="tel:09767960007">📞 Call</a>
+      <a class="btn btn-gold" href="#contact">Get in Touch</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:09767960007">📞 Call: 097679 60007</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge"><span class="dot"></span> Accepting new clients · Open Mon–Sat 10 AM</span>
+      <h1>Expert <span class="gold">Chartered Accountancy</span><br/>for Growing Businesses</h1>
+      <div class="hindi dev">कुमार करवा &amp; एसोसिएट्स</div>
+      <p class="lead">Trusted tax, audit &amp; advisory services in CIDCO, Chhatrapati Sambhajinagar. We make filing, compliance and financial planning smooth, punctual and stress-free.</p>
+      <div class="rating-row">
+        <span class="stars">★★★★★</span>
+        <span class="rating-num">5.0</span>
+        <span class="rating-sub">· 117 Google reviews</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="tel:09767960007">📞 Call 097679 60007</a>
+        <a class="btn btn-ghost" href="https://maps.app.goo.gl/gQQSuoouV7t5jv8h8" target="_blank" rel="noopener">📍 Get Directions</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Quick Connect</h3>
+      <div class="quick">
+        <a href="tel:09767960007">
+          <span class="ic">📞</span>
+          <span><small>Call us</small><b>097679 60007</b></span>
+        </a>
+        <a href="https://maps.app.goo.gl/gQQSuoouV7t5jv8h8" target="_blank" rel="noopener">
+          <span class="ic">📍</span>
+          <span><small>Visit office</small><b>Office No D, J Wing, N1 Rd, Mall, CIDCO</b></span>
+        </a>
+        <a href="#contact">
+          <span class="ic">✉️</span>
+          <span><small>Enquiry</small><b>Scroll to contact</b></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><div class="n">5.0★</div><div class="l">Average rating</div></div>
+    <div class="stat"><div class="n">117+</div><div class="l">Happy clients</div></div>
+    <div class="stat"><div class="n">10+</div><div class="l">Years of practice</div></div>
+    <div class="stat"><div class="n">24h</div><div class="l">Responsive support</div></div>
+  </div>
+</section>
+
+<section class="block services" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker">What We Do</span>
+      <h2>Our Services</h2>
+      <p>End-to-end financial &amp; compliance solutions tailored for individuals, firms and businesses.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic">📑</div><h3>ITR Filing</h3><p>Income Tax Return filing for salaried, business &amp; capital gains — accurate and on time, every year.</p></div>
+      <div class="card reveal"><div class="ic">💼</div><h3>Income Tax Consultancy</h3><p>Tax planning, notices &amp; assessments handled by experts with deep income-tax knowledge.</p></div>
+      <div class="card reveal"><div class="ic">🧾</div><h3>GST Services</h3><p>GST registration, monthly/quarterly returns and reconciliation made effortless.</p></div>
+      <div class="card reveal"><div class="ic">🔍</div><h3>Audit &amp; Assurance</h3><p>Statutory, tax and internal audits delivered with the highest professional standards.</p></div>
+      <div class="card reveal"><div class="ic">📊</div><h3>Accounting</h3><p>Bookkeeping, financial statements and MIS reporting to keep your books investor-ready.</p></div>
+      <div class="card reveal"><div class="ic">📈</div><h3>Business Advisory</h3><p>Financial strategy, structuring and compliance guidance for sustainable growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block why" id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" style="color:var(--gold-soft)">Why Clients Choose Us</span>
+      <h2>A Client-First CA Firm</h2>
+      <p>Real feedback from our Google reviews — professionalism, knowledge and responsiveness you can rely on.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><div class="ic">🎯</div><h4>Expert Knowledge</h4><p>Strong income-tax expertise across complex scenarios.</p></div>
+      <div class="why-item reveal"><div class="ic">⚡</div><h4>Prompt Response</h4><p>Quick, clear communication at every step.</p></div>
+      <div class="why-item reveal"><div class="ic">⏱️</div><h4>Punctual &amp; Professional</h4><p>Deadlines respected, process made stress-free.</p></div>
+      <div class="why-item reveal"><div class="ic">🤝</div><h4>Client-First Approach</h4><p>Smooth, well-coordinated and transparent service.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block reviews" id="reviews">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker">Loved by Clients</span>
+      <h2>What People Say</h2>
+      <p>Rated <b>5.0 ★</b> from <b>117 Google reviews</b>.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I had a great experience working with CA Mr. Kumar. They are highly professional, knowledgeable, and very responsive. They explained everything clearly and made the entire process smooth and stress-free."</p>
+        <div class="who"><div class="av">R</div><div><b>Rohit</b><small>Google Review</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The experience was exceptional. For anyone looking for a Chartered Accountancy firm that balances technical expertise with a client-first approach, this office is the right choice."</p>
+        <div class="who"><div class="av">T</div><div><b>Tushar Yadav</b><small>Google Review</small></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I really appreciate your work in filing my ITR for the year 2022-2023. A1 place with required facilities and good staff. Excellent service, great experience!"</p>
+        <div class="who"><div class="av">A</div><div><b>Apurva Wakhude</b><small>Google Review</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker">Get In Touch</span>
+      <h2>Visit or Call Us</h2>
+      <p>We're happy to help with your tax, audit and advisory needs.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Kumar Karwa &amp; Associates</h3>
+        <div class="ci">
+          <div class="ic">📍</div>
+          <div><b>Office Address</b><span>Office No D, J Wing, N1 Rd, Mall,<br/>CIDCO, Chhatrapati Sambhajinagar,<br/>Maharashtra 431006</span></div>
+        </div>
+        <div class="ci">
+          <div class="ic">📞</div>
+          <div><b>Phone</b><span><a href="tel:09767960007">097679 60007</a></span></div>
+        </div>
+        <div class="ci">
+          <div class="ic">🕙</div>
+          <div><b>Hours</b><span>Monday – Saturday: 10:00 AM onwards<br/>Sunday: Closed (call to confirm)</span></div>
+        </div>
+        <div class="ci">
+          <div class="ic">⭐</div>
+          <div><b>Rating</b><span>5.0 ★ from 117 Google reviews</span></div>
+        </div>
+        <a class="btn btn-gold" href="tel:09767960007">📞 Call Now</a>
+      </div>
+      <div class="reveal">
+        <div class="map">
+          <iframe title="Office location map" loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=75.3480%2C19.8690%2C75.3780%2C19.8860&layer=mapnik&marker=19.8778%2C75.3631"></iframe>
+        </div>
+        <a class="btn btn-ghost map-link" style="color:#102a43;background:#e7edf5;border:1px solid #d3deea" href="https://maps.app.goo.gl/gQQSuoouV7t5jv8h8" target="_blank" rel="noopener">Open in Google Maps →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <div class="brand">
+      <div class="logo">KK</div>
+      <div class="name">Kumar Karwa &amp; Associates<br/><small class="dev" style="color:var(--gold-soft);font-weight:500">कुमार करवा &amp; एसोसिएट्स</small></div>
+    </div>
+    <div class="social">
+      <a href="tel:09767960007" title="Call">📞</a>
+      <a href="https://maps.app.goo.gl/gQQSuoouV7t5jv8h8" target="_blank" rel="noopener" title="Directions">📍</a>
+      <a href="mailto:info@kumarkarwa.com" title="Email">✉️</a>
+    </div>
+  </div>
+  <div class="container" style="text-align:center;margin-top:22px">
+    <small>© <span id="yr"></span> Kumar Karwa &amp; Associates · Chartered Accountants · Chhatrapati Sambhajinagar, Maharashtra. All rights reserved.</small>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // mobile menu
+  const mb = document.getElementById('menuBtn'), mm = document.getElementById('mobileMenu');
+  mb.addEventListener('click', () => mm.style.display = mm.style.display === 'flex' ? 'none' : 'flex');
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mm.style.display = 'none'));
+  // scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 3) * 90 + 'ms';
+    io.observe(el);
+  });
+</script>
+</body>
+</html>

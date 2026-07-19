@@ -1,866 +1,190 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kailas Sonune & Associates | Chartered Accountant & Tax Consultants in Chhatrapati Sambhajinagar</title>
-    <meta name="description" content="Kailas Sonune & Associates is a premier Chartered Accountant firm in Chhatrapati Sambhajinagar offering expert services in Income Tax, GST, Auditing, Company Incorporation, and Business Consultancy. Rated 4.9/5 stars.">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#eff6ff',
-                            100: '#dbeafe',
-                            600: '#2563eb',
-                            700: '#1d4ed8',
-                            800: '#1e40af',
-                            900: '#0f172a',
-                        },
-                        gold: {
-                            500: '#f59e0b',
-                            600: '#d97706',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CSNWEBS — Premium Websites for Local Businesses</title>
+<meta name="description" content="CSNWEBS hosts premium, high-converting static websites for local businesses. Browse our client portfolio." />
+<meta name="theme-color" content="#4f46e5" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='23' font-size='18' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0b1120; --brand:#4f46e5; --brand2:#7c3aed; --accent:#f59e0b;
+    --bg:#f6f8fc; --card:#fff; --text:#0f172a; --muted:#64748b;
+    --border:rgba(15,23,42,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .dev{font-family:'Noto Sans Devanagari',sans-serif}
+  a{text-decoration:none;color:inherit}
+  .container{max-width:1120px;margin:0 auto;padding:0 22px}
+  .grad{background:linear-gradient(120deg,var(--brand),var(--brand2) 50%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;padding:12px 22px;border-radius:999px;transition:.25s}
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;box-shadow:0 14px 30px -12px rgba(79,70,229,.6)}
+  .btn-primary:hover{transform:translateY(-2px)}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem}
+  .logo .mk{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:800}
+
+  .hero{position:relative;overflow:hidden;background:radial-gradient(1000px 500px at 80% -10%,rgba(124,58,237,.18),transparent 60%),linear-gradient(160deg,#0b1120,#111c33);color:#fff;padding:90px 0 80px}
+  .hero .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.4;z-index:0}
+  .hero .b1{width:320px;height:320px;background:#4f46e5;top:-80px;left:-60px}
+  .hero .b2{width:280px;height:280px;background:#f59e0b;bottom:-90px;right:-40px}
+  .hero-inner{position:relative;z-index:2;max-width:760px}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 14px;border-radius:999px;font-size:.82rem}
+  .dot{width:8px;height:8px;border-radius:50%;background:#37d67a;box-shadow:0 0 0 4px rgba(55,214,122,.25)}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;line-height:1.1;margin:18px 0 14px}
+  .hero p{color:#c7d2fe;font-size:1.08rem;max-width:620px}
+  .hero-cta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .hero .ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff}
+  .hero .ghost:hover{background:rgba(255,255,255,.18)}
+
+  .stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:36px}
+  .stats .s b{font-size:1.7rem;display:block}
+  .stats .s span{color:#9fb3c8;font-size:.85rem}
+
+  section.block{padding:72px 0}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
+  .kicker{color:var(--brand);font-weight:700;letter-spacing:2px;font-size:.78rem;text-transform:uppercase}
+  .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;margin:8px 0 10px}
+  .sec-head p{color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:26px;transition:.25s;box-shadow:0 14px 34px -22px rgba(11,17,32,.4);display:flex;flex-direction:column;gap:10px}
+  .card:hover{transform:translateY(-6px);box-shadow:0 22px 44px -20px rgba(79,70,229,.4);border-color:transparent}
+  .card .top{display:flex;align-items:center;gap:14px}
+  .num{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand2));flex:none}
+  .card h3{font-size:1.18rem;line-height:1.2}
+  .card .hi{font-size:.82rem;color:var(--brand);font-weight:600}
+  .card .tag{color:var(--muted);font-size:.94rem}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;font-size:.82rem;color:var(--muted);margin-top:2px}
+  .meta span{background:#f1f5f9;border-radius:999px;padding:4px 10px}
+  .rate{color:#f59e0b;font-weight:700}
+  .card .go{margin-top:auto;padding-top:14px}
+  .card .go a{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:var(--brand)}
+  .card .go a:hover{gap:11px}
+
+  footer{background:var(--navy);color:#9fb3c8;padding:44px 0 28px;margin-top:20px}
+  .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+  .foot .logo{color:#fff}
+  .foot small{font-size:.84rem}
+  @media(max-width:560px){.hero{padding:64px 0 56px}.stats{gap:18px}}
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white">
+<body>
 
-    <!-- Top Announcement Bar -->
-    <div class="bg-brand-900 text-slate-200 text-xs sm:text-sm py-2 px-4">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-            <div class="flex items-center gap-4">
-                <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-gold-500"></i> Rana Nagar, Chhatrapati Sambhajinagar</span>
-                <span class="hidden md:flex items-center gap-1.5"><i class="fa-solid fa-clock text-gold-500"></i> Mon - Sat: 9:00 AM - 9:00 PM</span>
-            </div>
-            <div class="flex items-center gap-4">
-                <a href="tel:09970876728" class="hover:text-gold-500 transition font-semibold flex items-center gap-1.5"><i class="fa-solid fa-phone text-gold-500"></i> +91 99708 76728</a>
-                <span class="bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full font-medium text-xs flex items-center gap-1"><i class="fa-solid fa-star"></i> 4.9 (28 Reviews)</span>
-            </div>
-        </div>
+<header>
+  <div class="container nav">
+    <div class="logo"><span class="mk">C</span> CSNWEBS</div>
+    <a class="btn btn-primary" href="#clients">View Clients</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="container hero-inner">
+    <span class="badge"><span class="dot"></span> Multi-client static hosting on GitHub Pages</span>
+    <h1>Premium Websites for <span class="grad">Local Businesses</span></h1>
+    <p>We design fast, modern, conversion-focused websites for chartered accountants, coaches, clinics and shops — each hosted independently and scalable to 50+ clients from one repository.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#clients">Browse Client Sites →</a>
+      <a class="btn ghost" href="#how">How It Works</a>
     </div>
-
-    <!-- Sticky Header / Navbar -->
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Brand Logo -->
-            <a href="#" class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-900 to-brand-700 text-white flex items-center justify-center font-bold text-xl shadow-md">
-                    KS
-                </div>
-                <div>
-                    <span class="text-lg sm:text-xl font-extrabold text-brand-900 tracking-tight block leading-tight">KAILAS SONUNE & ASSOCIATES</span>
-                    <span class="text-xs font-semibold text-brand-600 tracking-wider uppercase">Chartered Accountants & GST Consultants</span>
-                </div>
-            </a>
-
-            <!-- Desktop Navigation -->
-            <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600">
-                <a href="#home" class="hover:text-brand-600 transition">Home</a>
-                <a href="#about" class="hover:text-brand-600 transition">About Us</a>
-                <a href="#services" class="hover:text-brand-600 transition">Services</a>
-                <a href="#why-us" class="hover:text-brand-600 transition">Why Us</a>
-                <a href="#testimonials" class="hover:text-brand-600 transition">Testimonials</a>
-                <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
-            </nav>
-
-            <!-- Call to Action Button -->
-            <div class="hidden sm:flex items-center gap-3">
-                <a href="tel:09970876728" class="bg-brand-900 hover:bg-brand-800 text-white px-5 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-brand-900/20 transition flex items-center gap-2">
-                    <i class="fa-solid fa-phone"></i> Book Consultation
-                </a>
-            </div>
-
-            <!-- Mobile Menu Button -->
-            <button id="menu-btn" class="lg:hidden text-slate-700 focus:outline-none p-2 rounded-lg hover:bg-slate-100 transition">
-                <i class="fa-solid fa-bars text-2xl"></i>
-            </button>
-        </div>
-
-        <!-- Mobile Menu Drawer -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-6 space-y-4 shadow-xl">
-            <a href="#home" class="block font-medium text-slate-700 hover:text-brand-600 py-1 mobile-link">Home</a>
-            <a href="#about" class="block font-medium text-slate-700 hover:text-brand-600 py-1 mobile-link">About Us</a>
-            <a href="#services" class="block font-medium text-slate-700 hover:text-brand-600 py-1 mobile-link">Services</a>
-            <a href="#why-us" class="block font-medium text-slate-700 hover:text-brand-600 py-1 mobile-link">Why Us</a>
-            <a href="#testimonials" class="block font-medium text-slate-700 hover:text-brand-600 py-1 mobile-link">Testimonials</a>
-            <a href="#contact" class="block font-medium text-slate-700 hover:text-brand-600 py-1 mobile-link">Contact</a>
-            <div class="pt-4 border-t border-slate-100 flex flex-col gap-3">
-                <a href="tel:09970876728" class="bg-brand-900 text-white text-center py-3 rounded-xl font-semibold shadow flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-phone"></i> Call: +91 99708 76728
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-800 to-slate-900 text-white py-20 lg:py-28">
-        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-7 space-y-6">
-                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-medium border border-white/10 text-amber-300">
-                    <i class="fa-solid fa-award"></i> Chhatrapati Sambhajinagar's Trusted CA Firm
-                </div>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
-                    Expert Financial, Tax & <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Audit Consultancy</span>
-                </h1>
-                <p class="text-lg text-slate-300 max-w-2xl leading-relaxed">
-                    Empowering businesses and individuals with accurate tax advice, seamless GST compliance, strategic auditing, and complete financial transparency.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 pt-4">
-                    <a href="#contact" class="bg-gold-500 hover:bg-gold-600 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-xl transition flex items-center justify-center gap-2 text-base">
-                        <i class="fa-solid fa-calendar-check"></i> Schedule Consultation
-                    </a>
-                    <a href="#services" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-semibold px-8 py-4 rounded-xl transition flex items-center justify-center gap-2 text-base">
-                        Explore Our Services <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Trust Badges -->
-                <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/10">
-                    <div>
-                        <div class="text-3xl font-extrabold text-amber-400">4.9★</div>
-                        <div class="text-xs text-slate-300 mt-1">28+ Verified Reviews</div>
-                    </div>
-                    <div>
-                        <div class="text-3xl font-extrabold text-white">100%</div>
-                        <div class="text-xs text-slate-300 mt-1">Transparency & Compliance</div>
-                    </div>
-                    <div>
-                        <div class="text-3xl font-extrabold text-amber-400">Expert</div>
-                        <div class="text-xs text-slate-300 mt-1">CA Professionals</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Hero Right Card -->
-            <div class="lg:col-span-5">
-                <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-8 shadow-2xl relative overflow-hidden">
-                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-gold-500/20 rounded-full blur-2xl"></div>
-                    <h3 class="text-2xl font-bold mb-6 text-white flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-lg bg-gold-500 text-slate-950 flex items-center justify-center font-bold">
-                            <i class="fa-solid fa-briefcase"></i>
-                        </div>
-                        Quick Assistance
-                    </h3>
-                    <div class="space-y-4 text-slate-200">
-                        <div class="flex items-start gap-3 bg-white/5 p-4 rounded-xl border border-white/10">
-                            <i class="fa-solid fa-file-invoice-dollar text-amber-400 text-xl mt-1"></i>
-                            <div>
-                                <h4 class="font-semibold text-white">Income Tax Return (ITR)</h4>
-                                <p class="text-sm text-slate-300">Fast & accurate ITR filing for salaried, business, and professionals.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3 bg-white/5 p-4 rounded-xl border border-white/10">
-                            <i class="fa-solid fa-percent text-amber-400 text-xl mt-1"></i>
-                            <div>
-                                <h4 class="font-semibold text-white">GST Consultation & Filing</h4>
-                                <p class="text-sm text-slate-300">GST registration, monthly/annual returns, and advisory services.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3 bg-white/5 p-4 rounded-xl border border-white/10">
-                            <i class="fa-solid fa-chart-line text-amber-400 text-xl mt-1"></i>
-                            <div>
-                                <h4 class="font-semibold text-white">Audit & Business Advisory</h4>
-                                <p class="text-sm text-slate-300">Statutory audit, tax audit, and streamlined financial operations.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mt-6 pt-6 border-t border-white/10 flex items-center justify-between">
-                        <span class="text-sm text-slate-300">Need immediate help?</span>
-                        <a href="tel:09970876728" class="bg-white text-brand-900 hover:bg-amber-400 font-bold px-4 py-2 rounded-lg text-sm transition">
-                            Call Now
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-6 space-y-6">
-                    <div class="inline-flex items-center gap-2 bg-brand-50 text-brand-700 px-4 py-1.5 rounded-full text-sm font-semibold">
-                        <i class="fa-solid fa-circle-info"></i> About Our Firm
-                    </div>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                        Committed to Financial Excellence & Professional Integrity
-                    </h2>
-                    <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
-                        At <strong class="text-slate-900">Kailas Sonune & Associates</strong>, we pride ourselves on providing accurate advice, timely service, and complete transparency in all financial dealings. Located in Rana Nagar, Chhatrapati Sambhajinagar, our firm is dedicated to supporting businesses, startups, and individuals with top-tier taxation, audit, and compliance solutions.
-                    </p>
-                    <p class="text-slate-600 leading-relaxed">
-                        Our deep expertise in GST, Income Tax, corporate audit, and business consultancy has helped numerous clients streamline their financial operations and achieve sustained growth.
-                    </p>
-
-                    <div class="grid grid-cols-2 gap-6 pt-4">
-                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
-                            <div class="text-2xl font-bold text-brand-600 mb-1">Accurate Advice</div>
-                            <p class="text-sm text-slate-500">Expert guidance tailored to current tax laws and regulations.</p>
-                        </div>
-                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
-                            <div class="text-2xl font-bold text-brand-600 mb-1">Timely Service</div>
-                            <p class="text-sm text-slate-500">Punctual filing and responsive support for peace of mind.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Card / Info Box -->
-                <div class="lg:col-span-6">
-                    <div class="bg-gradient-to-br from-brand-900 to-slate-900 rounded-3xl p-8 text-white shadow-xl relative overflow-hidden">
-                        <div class="absolute -right-12 -bottom-12 w-64 h-64 bg-gold-500/15 rounded-full blur-3xl"></div>
-                        <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
-                            <i class="fa-solid fa-address-card text-gold-500"></i> Office Information
-                        </h3>
-                        
-                        <div class="space-y-6">
-                            <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-gold-500">
-                                    <i class="fa-solid fa-location-dot"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">Location</h4>
-                                    <p class="text-sm text-slate-300 mt-1 leading-relaxed">
-                                        B-2, Abhinandan Hall Galli, Laxmi Narayan Apartment, beside Sai Ganesh Mandir, opp. Atithi Hotel, Rana Nagar, Chhatrapati Sambhajinagar, Maharashtra 431001
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-gold-500">
-                                    <i class="fa-solid fa-phone"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">Phone Number</h4>
-                                    <p class="text-sm text-slate-300 mt-1">
-                                        <a href="tel:09970876728" class="hover:text-gold-400 transition font-semibold">099708 76728</a>
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-gold-500">
-                                    <i class="fa-solid fa-clock"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">Working Hours</h4>
-                                    <p class="text-sm text-slate-300 mt-1">Open Daily · Closes 9:00 PM</p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-gold-500">
-                                    <i class="fa-solid fa-heart"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">Inclusivity</h4>
-                                    <p class="text-sm text-slate-300 mt-1">LGBTQ+ friendly environment</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-8 pt-6 border-t border-white/10">
-                            <a href="https://maps.app.goo.gl/26F9cvgpRUa8DQBq9" target="_blank" class="w-full bg-gold-500 hover:bg-gold-600 text-slate-950 font-bold py-3.5 px-6 rounded-xl transition flex items-center justify-center gap-2 text-center shadow-lg">
-                                <i class="fa-solid fa-map-location-dot"></i> Open in Google Maps
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="py-20 bg-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span class="bg-brand-100 text-brand-800 px-4 py-1.5 rounded-full text-sm font-semibold inline-block">
-                    What We Offer
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                    Comprehensive Professional Services
-                </h2>
-                <p class="text-slate-600 text-base sm:text-lg">
-                    Expert Chartered Accountancy and consultancy solutions tailored to your business and personal financial needs.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Service 1 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-slate-200/60 flex flex-col justify-between group">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
-                            <i class="fa-solid fa-file-invoice-dollar"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Income Tax Return (ITR)</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            Accurate and timely filing of Income Tax Returns for individuals, firms, HUF, and corporate entities with maximum tax savings advisory.
-                        </p>
-                    </div>
-                    <ul class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Salary & Business ITR</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Tax Notices & Scrutiny Support</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Capital Gains & TDS Filing</li>
-                    </ul>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-slate-200/60 flex flex-col justify-between group">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
-                            <i class="fa-solid fa-percent"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">GST Consultancy & Filing</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            End-to-end Goods and Services Tax (GST) solutions including registration, monthly/quarterly return filing, and reconciliation.
-                        </p>
-                    </div>
-                    <ul class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> New GST Registration</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> GSTR-1, GSTR-3B & Annual Returns</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Input Tax Credit (ITC) Matching</li>
-                    </ul>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-slate-200/60 flex flex-col justify-between group">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
-                            <i class="fa-solid fa-magnifying-glass-chart"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Auditing & Assurance</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            Rigorous statutory audits, tax audits, internal audits, and financial statement verification ensuring absolute compliance.
-                        </p>
-                    </div>
-                    <ul class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Statutory Tax Audit (Form 3CD)</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Internal & Management Audits</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Stock & Bank Audits</li>
-                    </ul>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-slate-200/60 flex flex-col justify-between group">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
-                            <i class="fa-solid fa-building"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Company Incorporation</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            Start your business right with professional company registration, LLP formation, partnership deed drafting, and ROC compliance.
-                        </p>
-                    </div>
-                    <ul class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Private Limited / LLP / OPC</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> MSME & Trademark Registration</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> ROC Annual Filings</li>
-                    </ul>
-                </div>
-
-                <!-- Service 5 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-slate-200/60 flex flex-col justify-between group">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
-                            <i class="fa-solid fa-chart-pie"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Business Consultancy</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            Strategic financial planning, project report preparation, loan syndication, and operational streamlining for businesses.
-                        </p>
-                    </div>
-                    <ul class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Financial Project Reports</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Working Capital Assessment</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Business Growth Advisory</li>
-                    </ul>
-                </div>
-
-                <!-- Service 6 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-slate-200/60 flex flex-col justify-between group">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
-                            <i class="fa-solid fa-book-open"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Bookkeeping & Accounting</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            Maintain organized books of accounts, ledger reconciliations, and financial statements preparation with expert supervision.
-                        </p>
-                    </div>
-                    <ul class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Ledger & Bank Reconciliation</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Balance Sheet & P&L Finalization</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Payroll & TDS Accounting</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Choose Us -->
-    <section id="why-us" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-5 space-y-6">
-                    <span class="bg-amber-100 text-amber-800 px-4 py-1.5 rounded-full text-sm font-semibold inline-block">
-                        Why Choose Us
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                        Your Growth Is Our Professional Commitment
-                    </h2>
-                    <p class="text-slate-600 leading-relaxed">
-                        We combine years of professional expertise with a personalized approach to ensure every client receives prompt, accurate, and transparent service.
-                    </p>
-                    <div class="space-y-4 pt-2">
-                        <div class="flex items-center gap-3 font-semibold text-slate-800">
-                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            Verified 4.9 Star Rating across 28+ Google Reviews
-                        </div>
-                        <div class="flex items-center gap-3 font-semibold text-slate-800">
-                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            Complete Transparency in All Dealings
-                        </div>
-                        <div class="flex items-center gap-3 font-semibold text-slate-800">
-                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            Proactive Tax Planning & Advisory
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <a href="tel:09970876728" class="inline-flex items-center gap-3 bg-brand-900 hover:bg-brand-800 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition">
-                            <i class="fa-solid fa-phone"></i> Speak With An Expert
-                        </a>
-                    </div>
-                </div>
-
-                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200/60 shadow-sm hover:shadow-md transition">
-                        <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center text-xl font-bold mb-4">
-                            <i class="fa-solid fa-shield-halved"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900 mb-2">Accurate & Reliable</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            Meticulous attention to detail ensuring error-free filings and compliance with latest taxation laws.
-                        </p>
-                    </div>
-
-                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200/60 shadow-sm hover:shadow-md transition">
-                        <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center text-xl font-bold mb-4">
-                            <i class="fa-solid fa-bolt"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900 mb-2">Timely Execution</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            Never miss a deadline again with our proactive scheduling and timely reminders.
-                        </p>
-                    </div>
-
-                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200/60 shadow-sm hover:shadow-md transition">
-                        <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center text-xl font-bold mb-4">
-                            <i class="fa-solid fa-handshake"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900 mb-2">Complete Transparency</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            Clear communication with no hidden fees or surprises—just honest professional guidance.
-                        </p>
-                    </div>
-
-                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200/60 shadow-sm hover:shadow-md transition">
-                        <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center text-xl font-bold mb-4">
-                            <i class="fa-solid fa-user-tie"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900 mb-2">Dedicated Support</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            Personalized attention to address all your financial queries and business challenges.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 bg-slate-900 text-white relative overflow-hidden">
-        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span class="bg-white/10 text-amber-300 px-4 py-1.5 rounded-full text-sm font-semibold inline-block border border-white/10">
-                    Client Testimonials
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
-                    Trusted by Businesses & Individuals
-                </h2>
-                <p class="text-slate-300 text-base sm:text-lg">
-                    Read what our clients have to say about their experience with Kailas Sonune & Associates.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimonial 1 -->
-                <div class="bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-1 text-amber-400 mb-4">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-slate-200 text-sm leading-relaxed italic mb-6">
-                            "Our experience with Kailas Sonune & Associates has been outstanding. The firm provides accurate advice, timely service, and complete transparency in all dealings. Their expertise in audit, taxation, and business consultancy has helped us streamline our operations. We truly appreciate their commitment and professionalism."
-                        </p>
-                    </div>
-                    <div class="flex items-center justify-between border-t border-white/10 pt-4">
-                        <div>
-                            <h4 class="font-bold text-white text-sm">Arati Shete</h4>
-                            <span class="text-xs text-slate-400">Google Review (8 months ago)</span>
-                        </div>
-                        <div class="w-10 h-10 rounded-full bg-gold-500 text-slate-950 font-bold flex items-center justify-center text-sm">
-                            AS
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 2 -->
-                <div class="bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-1 text-amber-400 mb-4">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-slate-200 text-sm leading-relaxed italic mb-6">
-                            "Thank you sir, for provide better service. Very professional and helpful team. Always prompt in addressing our tax queries."
-                        </p>
-                    </div>
-                    <div class="flex items-center justify-between border-t border-white/10 pt-4">
-                        <div>
-                            <h4 class="font-bold text-white text-sm">Amol Dhekale</h4>
-                            <span class="text-xs text-slate-400">Google Review (1 month ago)</span>
-                        </div>
-                        <div class="w-10 h-10 rounded-full bg-gold-500 text-slate-950 font-bold flex items-center justify-center text-sm">
-                            AD
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 3 -->
-                <div class="bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-1 text-amber-400 mb-4">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-slate-200 text-sm leading-relaxed italic mb-6">
-                            "Thank you sir, for provide better information and guidance regarding our GST and income tax matters. Highly recommended CA firm in Sambhajinagar."
-                        </p>
-                    </div>
-                    <div class="flex items-center justify-between border-t border-white/10 pt-4">
-                        <div>
-                            <h4 class="font-bold text-white text-sm">Kunal Kankariya</h4>
-                            <span class="text-xs text-slate-400">Google Review (1 month ago)</span>
-                        </div>
-                        <div class="w-10 h-10 rounded-full bg-gold-500 text-slate-950 font-bold flex items-center justify-center text-sm">
-                            KK
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Review Summary Banner -->
-            <div class="mt-12 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-6">
-                <div class="flex items-center gap-4">
-                    <div class="text-4xl sm:text-5xl font-extrabold text-amber-400">4.9</div>
-                    <div>
-                        <div class="flex items-center gap-1 text-amber-400 text-sm">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-sm text-slate-300 mt-0.5">Based on 28+ verified Google reviews</p>
-                    </div>
-                </div>
-                <a href="https://maps.app.goo.gl/26F9cvgpRUa8DQBq9" target="_blank" class="bg-white text-slate-900 hover:bg-amber-400 font-bold px-6 py-3 rounded-xl transition text-sm flex items-center gap-2">
-                    <i class="fa-brands fa-google"></i> Read All Reviews on Google
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact / Location Section -->
-    <section id="contact" class="py-20 bg-slate-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span class="bg-brand-100 text-brand-800 px-4 py-1.5 rounded-full text-sm font-semibold inline-block">
-                    Get in Touch
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                    Visit Our Office or Schedule a Consultation
-                </h2>
-                <p class="text-slate-600 text-base sm:text-lg">
-                    Have questions about Income Tax, GST, or Auditing? We are here to help.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                <!-- Left: Contact Details & Quick Form -->
-                <div class="lg:col-span-6 space-y-8">
-                    <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6">
-                        <h3 class="text-2xl font-bold text-slate-900">Contact Information</h3>
-                        
-                        <div class="space-y-4">
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 text-xl font-bold">
-                                    <i class="fa-solid fa-location-dot"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-slate-900">Office Address</h4>
-                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">
-                                        B-2, Abhinandan Hall Galli, Laxmi Narayan Apartment, beside Sai Ganesh Mandir, opp. Atithi Hotel, Rana Nagar, Chhatrapati Sambhajinagar, Maharashtra 431001
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 text-xl font-bold">
-                                    <i class="fa-solid fa-phone"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-slate-900">Phone Number</h4>
-                                    <p class="text-sm text-slate-600 mt-1">
-                                        <a href="tel:09970876728" class="text-brand-600 font-bold hover:underline">099708 76728</a>
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 text-xl font-bold">
-                                    <i class="fa-solid fa-clock"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-slate-900">Working Hours</h4>
-                                    <p class="text-sm text-slate-600 mt-1">Monday – Saturday: 9:00 AM – 9:00 PM</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="pt-4 border-t border-slate-100 flex gap-4">
-                            <a href="tel:09970876728" class="flex-1 bg-brand-900 hover:bg-brand-800 text-white font-bold py-3 px-4 rounded-xl text-center transition shadow flex items-center justify-center gap-2 text-sm">
-                                <i class="fa-solid fa-phone"></i> Call Now
-                            </a>
-                            <a href="https://maps.app.goo.gl/26F9cvgpRUa8DQBq9" target="_blank" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-center transition flex items-center justify-center gap-2 text-sm">
-                                <i class="fa-solid fa-directions"></i> Get Directions
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Interactive Consultation Inquiry Form -->
-                <div class="lg:col-span-6">
-                    <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Send an Inquiry</h3>
-                        <p class="text-slate-600 text-sm mb-6">Fill out the form below and our team will get back to you shortly.</p>
-                        
-                        <form id="inquiry-form" class="space-y-4" onsubmit="handleFormSubmit(event)">
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-1">Your Full Name</label>
-                                <input type="text" id="name" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-600 text-sm" placeholder="e.g. Rahul Sharma">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-1">Phone Number</label>
-                                <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-600 text-sm" placeholder="e.g. 9876543210">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-1">Service Required</label>
-                                <select id="service" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-600 text-sm bg-white">
-                                    <option value="Income Tax Return (ITR)">Income Tax Return (ITR)</option>
-                                    <option value="GST Registration & Filing">GST Registration & Filing</option>
-                                    <option value="Auditing & Assurance">Auditing & Assurance</option>
-                                    <option value="Company Incorporation">Company Incorporation</option>
-                                    <option value="Business Consultancy">Business Consultancy</option>
-                                    <option value="Bookkeeping & Accounting">Bookkeeping & Accounting</option>
-                                    <option value="Other Inquiry">Other Inquiry</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-1">Your Message / Requirements</label>
-                                <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-600 text-sm" placeholder="Briefly describe what you need assistance with..."></textarea>
-                            </div>
-                            <button type="submit" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-bold py-3.5 rounded-xl transition shadow-lg shadow-brand-900/20 text-sm flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-paper-plane"></i> Submit Inquiry
-                            </button>
-                        </form>
-                        <div id="form-success" class="hidden mt-4 p-4 bg-emerald-50 text-emerald-800 rounded-xl text-sm font-medium text-center">
-                            Thank you! Your inquiry has been received. We will contact you shortly.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Google Maps Embed Simulation / Card -->
-            <div class="mt-16 bg-white p-4 rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="w-full h-96 rounded-2xl overflow-hidden relative">
-                    <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3752.128456!2d75.321!3d19.876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb981a...%3A0x...!2sRana%20Nagar%2C%20Chhatrapati%20Sambhajinagar%2C%20Maharashtra%20431001!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin" 
-                        width="100%" 
-                        height="100%" 
-                        style="border:0;" 
-                        allowfullscreen="" 
-                        loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade"
-                        title="Kailas Sonune & Associates Location Map">
-                    </iframe>
-                    <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-slate-200 max-w-xs hidden sm:block">
-                        <h4 class="font-bold text-slate-900 text-sm">Kailas Sonune & Associates</h4>
-                        <p class="text-xs text-slate-600 mt-1">Rana Nagar, Chhatrapati Sambhajinagar</p>
-                        <a href="https://maps.app.goo.gl/26F9cvgpRUa8DQBq9" target="_blank" class="text-xs text-brand-600 font-bold hover:underline mt-2 inline-block">
-                            View on Google Maps &rarr;
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
-            <div class="space-y-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-brand-800 text-white flex items-center justify-center font-bold text-lg">
-                        KS
-                    </div>
-                    <span class="text-lg font-extrabold text-white tracking-tight">KAILAS SONUNE & ASSOCIATES</span>
-                </div>
-                <p class="text-sm text-slate-400 leading-relaxed">
-                    Premier Chartered Accountant firm in Chhatrapati Sambhajinagar providing expert tax, audit, GST, and business consultancy services.
-                </p>
-                <div class="flex items-center gap-3 text-amber-400 text-sm font-semibold">
-                    <i class="fa-solid fa-star"></i> 4.9 Rating (28+ Google Reviews)
-                </div>
-            </div>
-
-            <div class="space-y-4">
-                <h4 class="text-white font-bold text-base">Quick Links</h4>
-                <ul class="space-y-2 text-sm">
-                    <li><a href="#home" class="hover:text-white transition">Home</a></li>
-                    <li><a href="#about" class="hover:text-white transition">About Us</a></li>
-                    <li><a href="#services" class="hover:text-white transition">Services</a></li>
-                    <li><a href="#why-us" class="hover:text-white transition">Why Choose Us</a></li>
-                    <li><a href="#testimonials" class="hover:text-white transition">Testimonials</a></li>
-                    <li><a href="#contact" class="hover:text-white transition">Contact & Location</a></li>
-                </ul>
-            </div>
-
-            <div class="space-y-4">
-                <h4 class="text-white font-bold text-base">Our Services</h4>
-                <ul class="space-y-2 text-sm">
-                    <li><a href="#services" class="hover:text-white transition">Income Tax Return (ITR)</a></li>
-                    <li><a href="#services" class="hover:text-white transition">GST Registration & Filing</a></li>
-                    <li><a href="#services" class="hover:text-white transition">Auditing & Assurance</a></li>
-                    <li><a href="#services" class="hover:text-white transition">Company Incorporation</a></li>
-                    <li><a href="#services" class="hover:text-white transition">Business Consultancy</a></li>
-                    <li><a href="#services" class="hover:text-white transition">Bookkeeping & Accounting</a></li>
-                </ul>
-            </div>
-
-            <div class="space-y-4">
-                <h4 class="text-white font-bold text-base">Office Address</h4>
-                <p class="text-sm text-slate-400 leading-relaxed">
-                    B-2, Abhinandan Hall Galli, Laxmi Narayan Apartment, beside Sai Ganesh Mandir, opp. Atithi Hotel, Rana Nagar, Chhatrapati Sambhajinagar, Maharashtra 431001
-                </p>
-                <p class="text-sm text-slate-400">
-                    <strong class="text-white">Phone:</strong> <a href="tel:09970876728" class="hover:text-amber-400 transition">099708 76728</a>
-                </p>
-                <div class="pt-2">
-                    <a href="https://maps.app.goo.gl/26F9cvgpRUa8DQBq9" target="_blank" class="inline-flex items-center gap-2 text-xs font-semibold bg-white/10 hover:bg-white/20 text-white px-3 py-2 rounded-lg transition">
-                        <i class="fa-solid fa-map-location-dot"></i> View on Google Maps
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-            <p>&copy; 2026 Kailas Sonune & Associates. All rights reserved.</p>
-            <p>Designed with professional excellence for Chhatrapati Sambhajinagar.</p>
-        </div>
-    </footer>
-
-    <!-- Floating WhatsApp / Call Buttons -->
-    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
-        <a href="https://wa.me/919970876728?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20CA%20and%20Tax%20services." target="_blank" class="w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-2xl flex items-center justify-center text-2xl transition transform hover:scale-110" title="Chat on WhatsApp">
-            <i class="fa-brands fa-whatsapp"></i>
-        </a>
-        <a href="tel:09970876728" class="w-14 h-14 bg-brand-600 hover:bg-brand-700 text-white rounded-full shadow-2xl flex items-center justify-center text-xl transition transform hover:scale-110" title="Call Us">
-            <i class="fa-solid fa-phone"></i>
-        </a>
+    <div class="stats" id="stats">
+      <div class="s"><b id="statClients">0</b><span>Client websites</span></div>
+      <div class="s"><b>100%</b><span>Static &amp; fast</span></div>
+      <div class="s"><b>∞</b><span>Scale ready</span></div>
     </div>
+  </div>
+</section>
 
-    <!-- JavaScript for Mobile Menu & Form Submission -->
-    <script>
-        // Toggle Mobile Menu
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
+<section class="block" id="clients">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">Client Portfolio</span>
+      <h2>Our Websites</h2>
+      <p>Each business lives in its own folder with a unique GitHub Pages URL. Tap any card to visit the live site.</p>
+    </div>
+    <div class="grid" id="clientGrid">
+      <p style="color:var(--muted)">Loading client sites…</p>
+    </div>
+  </div>
+</section>
 
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+<section class="block" id="how" style="background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">Scalable by Design</span>
+      <h2>Built to manage 50+ clients</h2>
+      <p>Every client is a self-contained folder. Add a new business in minutes — no build step, no downtime.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="num">1</div><h3>Isolated folders</h3><p class="tag">Each site (HTML, CSS, JS, images) lives in its own <code>/N/</code> directory — zero cross-contamination.</p></div>
+      <div class="card"><div class="num">2</div><h3>Manifest-driven hub</h3><p class="tag">This portfolio reads <code>clients.json</code> to list every site automatically.</p></div>
+      <div class="card"><div class="num">3</div><h3>Unique URLs</h3><p class="tag">Live at <code>…github.io/CSNWEBS/N/</code> — shareable, indexable, professional.</p></div>
+      <div class="card"><div class="num">4</div><h3>Template kit</h3><p class="tag">Copy <code>/template/</code> to spin up a new client in seconds.</p></div>
+    </div>
+  </div>
+</section>
 
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
+<footer>
+  <div class="container foot">
+    <div class="logo"><span class="mk">C</span> CSNWEBS</div>
+    <small>© <span id="yr"></span> CSNWEBS · Multi-client static websites on GitHub Pages.</small>
+  </div>
+</footer>
 
-        // Form Submission Simulation
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('name').value;
-            const phone = document.getElementById('phone').value;
-            const service = document.getElementById('service').value;
-            const message = document.getElementById('message').value;
+<script>
+  // Fallback data (used if clients.json can't be fetched, e.g. opened via file://)
+  const FALLBACK = {
+    clients: [
+      { id:"1", name:"Kumar Karwa & Associates", nameHi:"कुमार करवा & एसोसिएट्स", tagline:"Chartered Accountants — Tax, Audit & Advisory", folder:"1", phone:"097679 60007", city:"Chhatrapati Sambhajinagar, Maharashtra", rating:"5.0", reviews:117 },
+      { id:"2", name:"Kailas Sonune & Associates", nameHi:"", tagline:"Chartered Accountant & Tax Consultants", folder:"2", phone:"099708 76728", city:"Chhatrapati Sambhajinagar, Maharashtra", rating:"", reviews:0 }
+    ]
+  };
 
-            // Show success message
-            const successDiv = document.getElementById('form-success');
-            successDiv.classList.remove('hidden');
-            document.getElementById('inquiry-form').reset();
+  async function loadClients(){
+    let data = FALLBACK;
+    try {
+      const r = await fetch('clients.json', { cache:'no-store' });
+      if (r.ok) { const j = await r.json(); if (j && Array.isArray(j.clients) && j.clients.length) data = j; }
+    } catch(e) { /* use fallback */ }
+    render(data.clients);
+  }
 
-            // Also open WhatsApp pre-filled message optionally or keep success alert
-            setTimeout(() => {
-                successDiv.classList.add('hidden');
-            }, 6000);
-        }
-    </script>
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+  function render(clients){
+    const grid = document.getElementById('clientGrid');
+    document.getElementById('statClients').textContent = clients.length;
+    if (!clients.length){ grid.innerHTML = '<p style="color:var(--muted)">No client sites yet.</p>'; return; }
+    grid.innerHTML = clients.map(c => {
+      const rating = c.rating ? `<span class="rate">★ ${esc(c.rating)}</span>` : '';
+      const reviews = (c.reviews && c.reviews>0) ? `<span>${esc(c.reviews)} reviews</span>` : '';
+      const hi = c.nameHi ? `<div class="hi dev">${esc(c.nameHi)}</div>` : '';
+      const phone = c.phone ? `<span>📞 ${esc(c.phone)}</span>` : '';
+      const city = c.city ? `<span>📍 ${esc(c.city)}</span>` : '';
+      return `
+      <div class="card">
+        <div class="top">
+          <div class="num">${esc(c.id)}</div>
+          <div><h3>${esc(c.name)}</h3>${hi}</div>
+        </div>
+        <div class="tag">${esc(c.tagline||'')}</div>
+        <div class="meta">${rating}${reviews}${phone}${city}</div>
+        <div class="go"><a href="${esc(c.folder)}/">Visit Website →</a></div>
+      </div>`;
+    }).join('');
+  }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  loadClients();
+</script>
 </body>
 </html>

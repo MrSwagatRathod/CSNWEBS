@@ -1,52 +1,69 @@
-# Kailas Sonune & Associates - Official Website
+# CSNWEBS — Multi-Client Static Websites
 
-A professional, high-performance one-page website built for **Kailas Sonune & Associates** (Chartered Accountant, GST Consultant, and Income Tax Return Consultant in Chhatrapati Sambhajinagar).
+This single GitHub repository hosts **multiple independent client websites** on GitHub Pages.
+Each client gets its own folder and a unique, shareable URL — scalable to 50+ clients
+with no build step.
 
-## 🌟 Features
-- **Modern & Responsive Design:** Built with Tailwind CSS and FontAwesome, fully responsive on mobile, tablet, and desktop screens.
-- **Business Details Integrated:** Accurate address in Rana Nagar, Chhatrapati Sambhajinagar, phone number (`099708 76728`), working hours, and Google Maps location.
-- **Services Showcase:** Income Tax Returns (ITR), GST Registration & Filing, Auditing & Assurance, Company Incorporation, Business Consultancy, and Bookkeeping.
-- **Client Testimonials:** Real reviews from Google Maps (Arati Shete, Amol Dhekale, Kunal Kankariya) highlighting 4.9★ rating.
-- **Interactive Elements:** Mobile navigation menu, consultation inquiry form, click-to-call buttons, and floating WhatsApp chat widget.
+## 🌐 Live URLs
+| Page | URL |
+|------|-----|
+| Portfolio hub | https://mrswagatrathod.github.io/CSNWEBS/ |
+| Client 1 — Kumar Karwa & Associates | https://mrswagatrathod.github.io/CSNWEBS/1/ |
+| Client 2 — Kailas Sonune & Associates | https://mrswagatrathod.github.io/CSNWEBS/2/ |
 
----
+## 📁 Folder structure
+```
+CSNWEBS/
+├─ index.html          # Portfolio hub (auto-lists clients from clients.json)
+├─ clients.json        # Manifest of all clients — source of truth for the hub
+├─ README.md           # This file
+├─ .nojekyll           # Disables Jekyll so every folder is served as static
+├─ 1/                  # Client 1 — Kumar Karwa & Associates
+│   └─ index.html      # (standalone site + its own assets if any)
+├─ 2/                  # Client 2 — Kailas Sonune & Associates
+│   ├─ index.html
+│   └─ README.md
+├─ template/           # Starter kit — copy to create a new client
+│   ├─ index.html
+│   └─ assets/css/style.css
+│   └─ assets/js/script.js
+└─ 3/ … 4/ … 50+/      # Add as needed
+```
 
-## 🚀 How to Run Locally
+## ➕ Add a new client (e.g. client N)
+1. Create a folder at the repo root: `N/`.
+2. Drop in a **complete standalone site**: `N/index.html` + `N/assets/…`.
+   (Fastest: copy `template/` → `N/` and edit.)
+3. Add an entry to **`clients.json`**:
+   ```json
+   {
+     "id": "N",
+     "name": "Business Name",
+     "nameHi": "बिजनेस नाव",
+     "tagline": "One-line description",
+     "folder": "N",
+     "phone": "098765 43210",
+     "city": "City, State",
+     "rating": "5.0",
+     "reviews": 120
+   }
+   ```
+4. Commit & push. The hub updates automatically — no rebuild config needed.
 
-1. Clone or download this repository.
-2. Open `index.html` in any modern web browser.
-   - Alternatively, use a local server like Live Server in VS Code.
+> Tip: `rating`/`reviews` are optional. Leave `rating` empty (`""`) and `reviews` `0`
+> if unknown; the hub simply hides them.
 
----
+## 🔄 Update an existing client
+Edit the files inside that client's folder (e.g. `1/index.html`) and push.
+GitHub Pages republishes on every push (usually within ~1 minute).
 
-## 🌐 How to Deploy Live on GitHub Pages (Free)
+## 🛠 How the hub works
+`index.html` fetches `clients.json` and renders a card per client with a direct
+link to `N/`. If the JSON can't be fetched (e.g. opened from disk), it falls back
+to a built-in list so the page never breaks.
 
-Follow these simple steps to make the website live on GitHub:
-
-1. **Create a GitHub Repository:**
-   - Go to [GitHub](https://github.com) and create a new public repository (e.g., `kailas-sonune-associates`).
-
-2. **Upload the Files:**
-   - Upload `index.html` and `README.md` to your repository via the GitHub web interface, or using Git via terminal:
-     ```bash
-     git init
-     git add index.html README.md
-     git commit -m "Initial commit - Kailas Sonune & Associates website"
-     git branch -M main
-     git remote add origin https://github.com/YOUR_USERNAME/kailas-sonune-associates.git
-     git push -u origin main
-     ```
-
-3. **Enable GitHub Pages:**
-   - Go to your repository on GitHub.
-   - Click on **Settings** tab at the top.
-   - In the left sidebar, click on **Pages**.
-   - Under **Build and deployment**, select **Source** as **Deploy from a branch**.
-   - Under **Branch**, select `main` (or `master`) and `/ (root)`, then click **Save**.
-   - Within 1 minute, GitHub will give you a live URL where your website is hosted (e.g., `https://yourusername.github.io/kailas-sonune-associates/`).
-
----
-
-## 📦 Alternative Free Deployment Options
-- **Netlify:** Drag and drop your project folder onto [Netlify Drop](https://drop.netlify.com/) for instant live deployment.
-- **Vercel:** Import your GitHub repository to [Vercel](https://vercel.com) for instant global deployment.
+## 📌 Notes
+- `.nojekyll` ensures folders like `1/`, `2/` and `template/` are served exactly
+  as written (Jekyll would otherwise ignore files/folders starting with `_`).
+- Keep each client folder **fully self-contained** (all assets referenced
+  relatively) so sites work no matter where they're served from.
